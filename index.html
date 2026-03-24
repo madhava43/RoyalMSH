@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d4a7a" />
+  <title>Royal Multi Speciality Hospital – Ongole | Advanced Care with a Human Touch</title>
+  <meta name="description" content="Royal Multi Speciality Hospital in Ongole provides expert medical care in Pediatrics, Ophthalmology, Gynecology, Surgery, and Orthopaedics. Accepts Aarogyasri &amp; EHS schemes." />
+  <meta name="keywords" content="Royal Multi Speciality Hospital, Ongole hospital, Pediatrics Ongole, Ophthalmology Ongole, Aarogyasri hospital, EHS hospital Ongole, NICU Ongole" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="advanced.css" />
+  <link rel="stylesheet" href="premium.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-hidden="true" aria-label="Page scroll progress"></div>
+
+  <!-- Emergency Banner -->
+  <div class="emergency-banner" id="emergencyBanner">
+    <div class="container">
+      <div class="emergency-content">
+        <span class="emergency-pulse"></span>
+        <strong>24/7 Emergency Services</strong>
+        <span class="emergency-divider">|</span>
+        <a href="tel:08592283338" class="emergency-number">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+          08592-283338
+        </a>
+        <span class="emergency-divider">|</span>
+        <span class="emergency-address">Sundarayya Bhavan Road, Ongole</span>
+      </div>
+      <button class="emergency-close" id="bannerClose" aria-label="Dismiss emergency notice">&times;</button>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <img src="royal ssh.png" alt="Royal Multi Speciality Hospital Logo" class="logo-img" />
+        </div>
+        <div class="logo-text">
+          <span class="logo-royal">ROYAL</span>
+          <span class="logo-hospital">MULTI SPECIALITY HOSPITAL</span>
+          <span class="logo-tagline">We care with Love</span>
+        </div>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#specialties">Specialties</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#services">Services</a>
+        <a href="#schemes">Schemes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:08592283338" class="btn btn-outline btn-sm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+          <span>Call Us</span>
+        </a>
+        <a href="#appointment" class="btn btn-primary btn-sm">Book Appointment</a>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navDrawer">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav overlay + drawer -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+  <div class="nav-drawer" id="navDrawer" role="dialog" aria-label="Navigation menu" aria-modal="true">
+    <div class="nav-drawer-header">
+      <a href="#" class="logo">
+        <div class="logo-icon small">
+          <img src="royal ssh.png" alt="Royal Multi Speciality Hospital Logo" class="logo-img" />
+        </div>
+        <div class="logo-text">
+          <span class="logo-royal">ROYAL</span>
+          <span class="logo-hospital">MULTI SPECIALITY HOSPITAL</span>
+        </div>
+      </a>
+      <button class="nav-drawer-close" id="drawerClose" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav aria-label="Mobile navigation">
+      <a href="#about">About Us</a>
+      <a href="#specialties">Specialties</a>
+      <a href="#doctors">Our Doctors</a>
+      <a href="#services">Services</a>
+      <a href="#schemes">Health Schemes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-drawer-actions">
+      <a href="tel:08592283338" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+        Call: 08592-283338
+      </a>
+      <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide active" style="background: linear-gradient(135deg, #0a3d62 0%, #1a6ca8 50%, #145a8c 100%);">
+        <div class="hero-slide-inner">
+          <div class="hero-slide-content">
+            <span class="hero-badge">Ongole's Trusted Healthcare</span>
+            <h1>Advanced Care with a<br/><em>Human Touch</em></h1>
+            <p>Comprehensive multi-speciality healthcare delivered with compassion, expertise, and state-of-the-art technology — right here in Ongole.</p>
+            <div class="hero-actions">
+              <a href="#appointment" class="btn btn-primary btn-lg">Book Appointment</a>
+              <a href="#specialties" class="btn btn-ghost btn-lg">Our Specialties</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-cards">
+              <div class="hero-stat-card">
+                <span class="hero-stat-number">5+</span>
+                <span class="hero-stat-label">Specialities</span>
+              </div>
+              <div class="hero-stat-card">
+                <span class="hero-stat-number">24/7</span>
+                <span class="hero-stat-label">Emergency Care</span>
+              </div>
+              <div class="hero-stat-card">
+                <span class="hero-stat-number">100%</span>
+                <span class="hero-stat-label">Cashless Schemes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background: linear-gradient(135deg, #1a3a2a 0%, #2a7d4f 50%, #1e6b3f 100%);">
+        <div class="hero-slide-inner">
+          <div class="hero-slide-content">
+            <span class="hero-badge">Government Health Schemes</span>
+            <h1>NTR Vaidya Seva &amp;<br/><em>EHS Accepted</em></h1>
+            <p>Quality healthcare accessible to all. We proudly accept Dr Nandamuri Taraka Rama Rao Vaidya Seva Trust and Employee Health Scheme (EHS) — cashless treatment for eligible patients.</p>
+            <div class="hero-actions">
+              <a href="#schemes" class="btn btn-primary btn-lg">Learn More</a>
+              <a href="tel:08592283338" class="btn btn-ghost btn-lg">Call Now</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="scheme-icons-hero">
+              <div class="scheme-badge-hero aarogyasri">
+                <svg viewBox="0 0 60 60" fill="none" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="rgba(255,255,255,0.15)"/><path d="M20 30 L30 20 L40 30 L30 40Z" fill="white" opacity="0.8"/><text x="30" y="52" text-anchor="middle" fill="white" font-size="8" font-weight="600">NTR VST</text></svg>
+              </div>
+              <div class="scheme-badge-hero ehs">
+                <svg viewBox="0 0 60 60" fill="none" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="rgba(255,255,255,0.15)"/><rect x="22" y="22" width="16" height="16" rx="3" fill="white" opacity="0.8"/><text x="30" y="52" text-anchor="middle" fill="white" font-size="10" font-weight="600">EHS</text></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background: linear-gradient(135deg, #3d1a62 0%, #6b35a8 50%, #5a2d8c 100%);">
+        <div class="hero-slide-inner">
+          <div class="hero-slide-content">
+            <span class="hero-badge">Expert Medical Team</span>
+            <h1>Specialists You<br/><em>Can Trust</em></h1>
+            <p>Our team of experienced doctors brings together expertise across Pediatrics, Ophthalmology, Gynecology, Surgery, and Orthopaedics.</p>
+            <div class="hero-actions">
+              <a href="#doctors" class="btn btn-primary btn-lg">Meet Our Doctors</a>
+              <a href="#appointment" class="btn btn-ghost btn-lg">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-controls" role="group" aria-label="Slide navigation">
+      <button class="hero-prev" onclick="changeSlide(-1)" aria-label="Previous slide">&#8249;</button>
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Slides">
+        <button class="hero-dot active" onclick="goToSlide(0)" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+        <button class="hero-dot" onclick="goToSlide(1)" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+        <button class="hero-dot" onclick="goToSlide(2)" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+      </div>
+      <button class="hero-next" onclick="changeSlide(1)" aria-label="Next slide">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- Quick Links Bar -->
+  <div class="quick-links-bar">
+    <div class="container">
+      <div class="quick-links">
+        <a href="#appointment" class="quick-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          Book Appointment
+        </a>
+        <a href="tel:08592283338" class="quick-link emergency">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+          Emergency: 08592-283338
+        </a>
+        <a href="#schemes" class="quick-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path></svg>
+          NTR Vaidya Seva &amp; EHS
+        </a>
+        <a href="#doctors" class="quick-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          Our Specialists
+        </a>
+        <a href="#contact" class="quick-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          Location
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ ECG HEARTBEAT DIVIDER ══════════════════════════════ -->
+  <div class="ecg-divider" aria-hidden="true">
+    <svg class="ecg-svg" viewBox="0 0 1200 60" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Ghost / preview of the full waveform -->
+      <path class="ecg-ghost" d="M0,30 H80 L85,26 L90,21 L95,26 L100,30 H130 L133,37 L136,4 L139,60 L145,30 H175 L183,24 L196,13 L209,24 L215,30 H480 L485,26 L490,21 L495,26 L500,30 H530 L533,37 L536,4 L539,60 L545,30 H575 L583,24 L596,13 L609,24 L615,30 H880 L885,26 L890,21 L895,26 L900,30 H930 L933,37 L936,4 L939,60 L945,30 H975 L983,24 L996,13 L1009,24 L1015,30 H1200"/>
+      <!-- Animated draw line - traces itself using stroke-dashoffset -->
+      <path class="ecg-draw" d="M0,30 H80 L85,26 L90,21 L95,26 L100,30 H130 L133,37 L136,4 L139,60 L145,30 H175 L183,24 L196,13 L209,24 L215,30 H480 L485,26 L490,21 L495,26 L500,30 H530 L533,37 L536,4 L539,60 L545,30 H575 L583,24 L596,13 L609,24 L615,30 H880 L885,26 L890,21 L895,26 L900,30 H930 L933,37 L936,4 L939,60 L945,30 H975 L983,24 L996,13 L1009,24 L1015,30 H1200"/>
+    </svg>
+    <div class="ecg-heart">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="#e53935" aria-hidden="true">
+        <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ═══ STATS COUNTER SECTION ══════════════════════════════ -->
+  <section class="stats-section" aria-label="Hospital at a glance">
+    <div class="container">
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <div class="stat-number"><span class="counter" data-target="5000" data-suffix="+">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">Patients Served</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div class="stat-number"><span class="counter" data-target="10" data-suffix="+">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">Years of Service</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div class="stat-number"><span class="counter" data-target="5">0</span><span class="suffix"></span></div>
+          <div class="stat-label">Specialities</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="stat-number"><span class="counter" data-target="24">0</span><span class="suffix">/7</span></div>
+          <div class="stat-label">Emergency Care</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div class="stat-number"><span class="counter" data-target="100">0</span><span class="suffix">%</span></div>
+          <div class="stat-label">Cashless Schemes</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="stat-number"><span class="counter" data-target="5">0</span><span class="suffix">★</span></div>
+          <div class="stat-label">Patient Rating</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TRUST STRIP ══════════════════════════════════════════ -->
+  <div class="trust-strip" aria-label="Certifications and accreditations">
+    <div class="container">
+      <div class="trust-strip-inner">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <strong>Government Approved</strong> Hospital
+        </div>
+        <span class="trust-sep">|</span>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          <strong>NTR Vaidya Seva</strong> Empanelled
+        </div>
+        <span class="trust-sep">|</span>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <strong>EHS</strong> Empanelled Hospital
+        </div>
+        <span class="trust-sep">|</span>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          <strong>NICU &amp; ICU</strong> Equipped
+        </div>
+        <span class="trust-sep">|</span>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Emergency <strong>08592-283338</strong>
+        </div>
+        <span class="trust-sep">|</span>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <strong>Ongole,</strong> Prakasam Dt.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-logo-large">
+            <img src="royal ssh.png" alt="Royal Multi Speciality Hospital Logo" class="about-logo-img" />
+          </div>
+          <div class="about-badge">Est. Ongole</div>
+        </div>
+        <div class="about-content">
+          <span class="section-badge">About Us</span>
+          <h2 class="section-title">Care with Love — <span class="highlight">Our Promise</span></h2>
+          <p class="about-lead">Royal Multi Speciality Hospital stands as Ongole's trusted centre for comprehensive healthcare. We combine clinical excellence with genuine compassion, ensuring every patient feels valued and cared for.</p>
+          <div class="about-values">
+            <div class="value-item">
+              <div class="value-icon green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              </div>
+              <div>
+                <strong>Clinical Excellence</strong>
+                <p>Advanced diagnostics and treatment protocols guided by experienced specialists.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path></svg>
+              </div>
+              <div>
+                <strong>Patient-First Approach</strong>
+                <p>Every decision is made with the patient's well-being, dignity, and comfort at its core.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div>
+                <strong>24/7 Availability</strong>
+                <p>Round-the-clock emergency services so you're never alone in a medical crisis.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 00-3-3.87"></path><path d="M16 3.13a4 4 0 010 7.75"></path></svg>
+              </div>
+              <div>
+                <strong>Inclusive Healthcare</strong>
+                <p>Accepting government schemes like NTR Vaidya Seva &amp; EHS to reach every family in need.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ WHY CHOOSE ROYAL ════════════════════════════════════ -->
+  <section class="section why-section" id="why">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Why Royal</span>
+        <h2 class="section-title">Why Patients <span class="highlight">Choose Us</span></h2>
+        <p class="section-subtitle">8 reasons thousands of families in Prakasam district trust Royal Multi Speciality Hospital for their healthcare needs.</p>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card">
+          <div class="why-icon-wrap blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>Government Approved</h4>
+            <p>Officially empanelled under Dr Nandamuri Taraka Rama Rao Vaidya Seva Trust and EHS schemes for cashless treatment.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-wrap green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>Expert Specialists</h4>
+            <p>5 highly qualified doctors with MD, MS &amp; DNB degrees across key specialities.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-wrap teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>Advanced Technology</h4>
+            <p>Modern equipment for Phaco surgery, Laparoscopy, imaging &amp; intensive monitoring.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-wrap red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>24/7 Emergency &amp; ICU</h4>
+            <p>Round-the-clock emergency services with NICU, ICU and trained critical care staff.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-wrap pink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>Compassionate Care</h4>
+            <p>We treat every patient like family — our motto "We care with Love" guides every interaction.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-wrap orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>Affordable Pricing</h4>
+            <p>Transparent, fair pricing with cashless options through government &amp; private insurance.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-wrap navy">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>Minimal Wait Times</h4>
+            <p>Efficient outpatient flow with online appointment booking for scheduled consultations.</p>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon-wrap gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="why-text">
+            <h4>Central Ongole Location</h4>
+            <p>Conveniently located on Sundarayya Bhavan Road — accessible from all parts of the city.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialties Section -->
+  <section class="section specialties-section" id="specialties">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">What We Treat</span>
+        <h2 class="section-title">Our <span class="highlight">Core Specialties</span></h2>
+        <p class="section-subtitle">Expert care across six major medical disciplines, delivered by qualified specialists with years of dedicated practice.</p>
+      </div>
+
+      <div class="specialties-grid">
+
+        <!-- Pediatrics & NICU -->
+        <div class="specialty-card" id="pediatrics">
+          <div class="specialty-icon-wrap blue">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Baby/child figure -->
+              <circle cx="32" cy="16" r="10" fill="#1a6ca8" opacity="0.15"/>
+              <circle cx="32" cy="16" r="7" fill="#1a6ca8"/>
+              <!-- Body -->
+              <path d="M20 36 C20 28 24 26 32 26 C40 26 44 28 44 36 L44 44 C44 48 40 50 32 50 C24 50 20 48 20 44Z" fill="#1a6ca8" opacity="0.8"/>
+              <!-- Arms -->
+              <path d="M20 32 C15 32 13 36 15 38 C17 40 20 38 20 36" fill="#1a6ca8" opacity="0.6"/>
+              <path d="M44 32 C49 32 51 36 49 38 C47 40 44 38 44 36" fill="#1a6ca8" opacity="0.6"/>
+              <!-- Stethoscope -->
+              <circle cx="32" cy="38" r="5" fill="white" opacity="0.4"/>
+              <circle cx="32" cy="38" r="2" fill="white" opacity="0.7"/>
+              <!-- NICU indicator -->
+              <circle cx="48" cy="14" r="7" fill="#e53935"/>
+              <text x="48" y="17" text-anchor="middle" fill="white" font-size="6" font-weight="bold">ICU</text>
+            </svg>
+          </div>
+          <div class="specialty-content">
+            <h3>Pediatrics &amp; NICU</h3>
+            <p>Specialized newborn &amp; child healthcare. Our NICU provides critical care for premature and high-risk neonates.</p>
+            <ul class="specialty-list">
+              <li>Neonatal Intensive Care (NICU)</li>
+              <li>Child Growth &amp; Vaccination</li>
+              <li>Pediatric Respiratory Care</li>
+              <li>Childhood Infections &amp; Fever</li>
+            </ul>
+            <div class="specialty-doctor">
+              <div class="doc-avatar blue">JB</div>
+              <span>Dr. G. Jagadish Babu</span>
+            </div>
+          </div>
+          <a href="#doctors" class="specialty-link">Learn More →</a>
+        </div>
+
+        <!-- Ophthalmology -->
+        <div class="specialty-card" id="ophthalmology">
+          <div class="specialty-icon-wrap teal">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Eye shape -->
+              <path d="M8 32 C8 32 18 14 32 14 C46 14 56 32 56 32 C56 32 46 50 32 50 C18 50 8 32 8 32Z" fill="#0d7377" opacity="0.15"/>
+              <path d="M10 32 C10 32 19 16 32 16 C45 16 54 32 54 32 C54 32 45 48 32 48 C19 48 10 32 10 32Z" stroke="#0d7377" stroke-width="2.5" fill="none"/>
+              <!-- Iris -->
+              <circle cx="32" cy="32" r="11" fill="#0d7377" opacity="0.8"/>
+              <!-- Pupil -->
+              <circle cx="32" cy="32" r="6" fill="#0a5254"/>
+              <!-- Highlight -->
+              <circle cx="28" cy="28" r="2.5" fill="white" opacity="0.7"/>
+              <!-- Retina rays -->
+              <line x1="32" y1="18" x2="32" y2="22" stroke="#0d7377" stroke-width="1.5" opacity="0.5"/>
+              <line x1="32" y1="42" x2="32" y2="46" stroke="#0d7377" stroke-width="1.5" opacity="0.5"/>
+              <line x1="44" y1="24" x2="41" y2="26" stroke="#0d7377" stroke-width="1.5" opacity="0.5"/>
+              <line x1="20" y1="24" x2="23" y2="26" stroke="#0d7377" stroke-width="1.5" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="specialty-content">
+            <h3>Ophthalmology &amp; Retina</h3>
+            <p>Advanced eye care including Phacoemulsification cataract surgery and comprehensive retina services.</p>
+            <ul class="specialty-list">
+              <li>Phaco Cataract Surgery</li>
+              <li>Retina &amp; Vitreous Services</li>
+              <li>Glaucoma Management</li>
+              <li>Diabetic Retinopathy Care</li>
+            </ul>
+            <div class="specialty-doctor">
+              <div class="doc-avatar teal">SS</div>
+              <span>Dr. Myneni Sravana Sudhamayi</span>
+            </div>
+          </div>
+          <a href="#doctors" class="specialty-link">Learn More →</a>
+        </div>
+
+        <!-- Obstetrics & Gynecology -->
+        <div class="specialty-card" id="gynecology">
+          <div class="specialty-icon-wrap pink">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Uterus simplified -->
+              <path d="M22 42 C22 50 24 54 32 54 C40 54 42 50 42 42 L42 34 C42 28 38 24 32 24 C26 24 22 28 22 34Z" fill="#c2185b" opacity="0.15"/>
+              <path d="M24 42 C24 49 26 52 32 52 C38 52 40 49 40 42 L40 34 C40 29 37 26 32 26 C27 26 24 29 24 34Z" stroke="#c2185b" stroke-width="2.5" fill="none"/>
+              <!-- Fallopian tubes -->
+              <path d="M24 32 C20 28 14 28 12 24" stroke="#c2185b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <path d="M40 32 C44 28 50 28 52 24" stroke="#c2185b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <!-- Ovaries -->
+              <ellipse cx="10" cy="22" rx="6" ry="4.5" fill="#c2185b" opacity="0.7"/>
+              <ellipse cx="54" cy="22" rx="6" ry="4.5" fill="#c2185b" opacity="0.7"/>
+              <!-- Baby symbol inside -->
+              <circle cx="32" cy="38" r="7" fill="#c2185b" opacity="0.2"/>
+              <circle cx="32" cy="36" r="3" fill="#c2185b" opacity="0.6"/>
+              <path d="M29 40 C29 44 35 44 35 40" fill="#c2185b" opacity="0.6"/>
+              <!-- Heart above -->
+              <path d="M29 16 C29 14 31 13 32 14.5 C33 13 35 14 35 16 C35 18 32 21 32 21 C32 21 29 18 29 16Z" fill="#c2185b"/>
+            </svg>
+          </div>
+          <div class="specialty-content">
+            <h3>Obstetrics &amp; Gynecology</h3>
+            <p>Comprehensive women's healthcare from prenatal care to complex gynaecological procedures.</p>
+            <ul class="specialty-list">
+              <li>High-Risk Pregnancy Management</li>
+              <li>Normal &amp; Caesarean Deliveries</li>
+              <li>Laparoscopic Gynae Surgery</li>
+              <li>Menstrual Disorder Treatment</li>
+            </ul>
+            <div class="specialty-doctor">
+              <div class="doc-avatar pink">SR</div>
+              <span>Dr. S. Radha</span>
+            </div>
+          </div>
+          <a href="#doctors" class="specialty-link">Learn More →</a>
+        </div>
+
+        <!-- General Surgery -->
+        <div class="specialty-card" id="surgery">
+          <div class="specialty-icon-wrap orange">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Scalpel -->
+              <path d="M12 52 L42 22 L50 14 L48 12 L40 20 L10 50Z" fill="#e65100" opacity="0.15"/>
+              <path d="M14 50 L42 22 L50 14" stroke="#e65100" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M42 22 L48 12 L52 16 L44 24Z" fill="#e65100"/>
+              <!-- Laparoscope circle -->
+              <circle cx="44" cy="44" r="14" fill="#e65100" opacity="0.1"/>
+              <circle cx="44" cy="44" r="10" stroke="#e65100" stroke-width="2" fill="none"/>
+              <!-- Camera lens -->
+              <circle cx="44" cy="44" r="5" fill="#e65100" opacity="0.5"/>
+              <circle cx="42" cy="42" r="1.5" fill="white" opacity="0.6"/>
+            </svg>
+          </div>
+          <div class="specialty-content">
+            <h3>General &amp; Laparoscopic Surgery</h3>
+            <p>Minimally invasive laparoscopic procedures alongside comprehensive general surgical expertise.</p>
+            <ul class="specialty-list">
+              <li>Laparoscopic Cholecystectomy</li>
+              <li>Hernia Repair (Lap &amp; Open)</li>
+              <li>Appendectomy</li>
+              <li>Gastrointestinal Surgery</li>
+            </ul>
+            <div class="specialty-doctor">
+              <div class="doc-avatar orange">PR</div>
+              <span>Dr. G. Prakash Rao</span>
+            </div>
+          </div>
+          <a href="#doctors" class="specialty-link">Learn More →</a>
+        </div>
+
+        <!-- Orthopaedics -->
+        <div class="specialty-card" id="orthopaedics">
+          <div class="specialty-icon-wrap navy">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Spine simplified -->
+              <rect x="28" y="8" width="8" height="7" rx="2" fill="#1a237e" opacity="0.8"/>
+              <rect x="28" y="17" width="8" height="7" rx="2" fill="#1a237e" opacity="0.7"/>
+              <rect x="28" y="26" width="8" height="7" rx="2" fill="#1a237e" opacity="0.7"/>
+              <rect x="28" y="35" width="8" height="7" rx="2" fill="#1a237e" opacity="0.7"/>
+              <rect x="28" y="44" width="8" height="7" rx="2" fill="#1a237e" opacity="0.6"/>
+              <!-- Discs -->
+              <rect x="26" y="15" width="12" height="2.5" rx="1" fill="#5c6bc0"/>
+              <rect x="26" y="24" width="12" height="2.5" rx="1" fill="#5c6bc0"/>
+              <rect x="26" y="33" width="12" height="2.5" rx="1" fill="#5c6bc0"/>
+              <rect x="26" y="42" width="12" height="2.5" rx="1" fill="#5c6bc0"/>
+              <!-- Bone cross on left -->
+              <rect x="10" y="38" width="16" height="5" rx="2.5" fill="#1a237e" opacity="0.6"/>
+              <rect x="16" y="34" width="5" height="14" rx="2.5" fill="#1a237e" opacity="0.6"/>
+              <!-- Joint circle -->
+              <circle cx="52" cy="44" r="10" fill="#1a237e" opacity="0.15"/>
+              <circle cx="52" cy="44" r="6" fill="#1a237e" opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="specialty-content">
+            <h3>Orthopaedics &amp; Spine Surgery</h3>
+            <p>Complete bone and joint care including joint replacement surgeries and complex spine procedures.</p>
+            <ul class="specialty-list">
+              <li>Total Knee Replacement</li>
+              <li>Hip Replacement Surgery</li>
+              <li>Spine Surgery &amp; Disc Care</li>
+              <li>Fracture Management</li>
+            </ul>
+            <div class="specialty-doctor">
+              <div class="doc-avatar navy">KH</div>
+              <span>Dr. G. Kamal Hussain</span>
+            </div>
+          </div>
+          <a href="#doctors" class="specialty-link">Learn More →</a>
+        </div>
+
+        <!-- Emergency & ICU -->
+        <div class="specialty-card featured" id="emergency">
+          <div class="specialty-icon-wrap red">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Cross -->
+              <rect x="24" y="10" width="16" height="44" rx="4" fill="#c62828"/>
+              <rect x="10" y="24" width="44" height="16" rx="4" fill="#c62828"/>
+              <!-- Heartbeat pulse -->
+              <polyline points="14,40 20,40 24,28 28,52 32,36 36,44 40,40 50,40" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="specialty-content">
+            <h3>Emergency &amp; Critical Care</h3>
+            <p>Round-the-clock emergency medical services with trained staff and ICU facilities for critical patients.</p>
+            <ul class="specialty-list">
+              <li>24/7 Emergency Room</li>
+              <li>Intensive Care Unit (ICU)</li>
+              <li>Trauma Management</li>
+              <li>Critical Care Monitoring</li>
+            </ul>
+            <div class="specialty-emergency">
+              <a href="tel:08592283338" class="emergency-call-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+                Call Emergency: 08592-283338
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors Section -->
+  <section class="section doctors-section" id="doctors">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Our Team</span>
+        <h2 class="section-title">Meet Our <span class="highlight">Specialists</span></h2>
+        <p class="section-subtitle">Highly qualified physicians dedicated to providing the best possible care for you and your family.</p>
+      </div>
+
+      <div class="doctors-grid">
+
+        <!-- Dr. G. Jagadish Babu -->
+        <div class="doctor-card">
+          <div class="doctor-photo blue">
+            <div class="doctor-avatar-large">
+              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#dbeafe"/>
+                <!-- Head -->
+                <circle cx="50" cy="35" r="18" fill="#1a6ca8"/>
+                <!-- Stethoscope -->
+                <path d="M34 60 C34 52 38 48 50 48 C62 48 66 52 66 60 L66 72 C66 78 62 82 50 82 C38 82 34 78 34 72Z" fill="#1a6ca8" opacity="0.85"/>
+                <!-- Coat details -->
+                <rect x="46" y="48" width="8" height="34" rx="1" fill="white" opacity="0.3"/>
+                <!-- Stethoscope accessory -->
+                <path d="M44 62 C40 58 40 54 44 52 C46 51 48 52 49 54" stroke="white" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8"/>
+                <circle cx="43" cy="52" r="3" fill="white" opacity="0.8"/>
+                <!-- Collar -->
+                <path d="M42 50 L50 56 L58 50" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="doctor-specialty-badge">Pediatrics</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. G. Jagadish Babu</h3>
+            <p class="doctor-degree">MD (Pediatrics)</p>
+            <p class="doctor-specialty">Specialist in Pediatrics &amp; Neonatology</p>
+            <div class="doctor-tags">
+              <span class="tag">NICU</span>
+              <span class="tag">Neonatology</span>
+              <span class="tag">Child Health</span>
+            </div>
+            <p class="doctor-desc">Expert in neonatal intensive care and pediatric medicine with specialized training in managing premature newborns and complex childhood illnesses.</p>
+            <a href="#appointment" class="btn btn-primary btn-sm doctor-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <!-- Dr. Myneni Sravana Sudhamayi -->
+        <div class="doctor-card">
+          <div class="doctor-photo teal">
+            <div class="doctor-avatar-large">
+              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#d1faf5"/>
+                <!-- Head with hair (female) -->
+                <circle cx="50" cy="34" r="17" fill="#0d7377"/>
+                <!-- Hair -->
+                <path d="M33 30 C33 22 40 16 50 16 C60 16 67 22 67 30 C67 26 64 22 60 20 C56 18 44 18 40 20 C36 22 33 26 33 30Z" fill="#5d4037"/>
+                <!-- Body/coat -->
+                <path d="M34 60 C34 52 38 48 50 48 C62 48 66 52 66 60 L66 72 C66 78 62 82 50 82 C38 82 34 78 34 72Z" fill="#0d7377" opacity="0.85"/>
+                <rect x="46" y="48" width="8" height="34" rx="1" fill="white" opacity="0.3"/>
+                <!-- Eye chart icon -->
+                <rect x="55" y="55" width="10" height="12" rx="1" fill="white" opacity="0.4"/>
+                <line x1="57" y1="58" x2="63" y2="58" stroke="#0d7377" stroke-width="1" opacity="0.7"/>
+                <line x1="57" y1="61" x2="63" y2="61" stroke="#0d7377" stroke-width="1" opacity="0.7"/>
+                <line x1="57" y1="64" x2="63" y2="64" stroke="#0d7377" stroke-width="1" opacity="0.7"/>
+                <!-- Collar -->
+                <path d="M42 50 L50 56 L58 50" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="doctor-specialty-badge teal">Ophthalmology</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Myneni Sravana Sudhamayi</h3>
+            <p class="doctor-degree">MS (Ophthalmology)</p>
+            <p class="doctor-specialty">Ophthalmologist &amp; Retina Specialist</p>
+            <div class="doctor-tags">
+              <span class="tag teal">Phaco Surgery</span>
+              <span class="tag teal">Retina</span>
+              <span class="tag teal">Glaucoma</span>
+            </div>
+            <p class="doctor-desc">Specializes in phacoemulsification cataract surgery and comprehensive retina services. Expert in diabetic retinopathy and macular degeneration management.</p>
+            <a href="#appointment" class="btn btn-primary btn-sm doctor-btn teal">Book Appointment</a>
+          </div>
+        </div>
+
+        <!-- Dr. S. Radha -->
+        <div class="doctor-card">
+          <div class="doctor-photo pink">
+            <div class="doctor-avatar-large">
+              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#fce4ec"/>
+                <!-- Head -->
+                <circle cx="50" cy="34" r="17" fill="#c2185b"/>
+                <!-- Hair -->
+                <path d="M33 30 C33 22 40 16 50 16 C60 16 67 22 67 30 C67 26 64 22 60 20 C56 18 44 18 40 20 C36 22 33 26 33 30Z" fill="#4a148c"/>
+                <!-- Bindi -->
+                <circle cx="50" cy="28" r="2" fill="#f06292"/>
+                <!-- Body/coat -->
+                <path d="M34 60 C34 52 38 48 50 48 C62 48 66 52 66 60 L66 72 C66 78 62 82 50 82 C38 82 34 78 34 72Z" fill="#c2185b" opacity="0.85"/>
+                <rect x="46" y="48" width="8" height="34" rx="1" fill="white" opacity="0.3"/>
+                <!-- Mother/baby icon -->
+                <circle cx="42" cy="60" r="5" fill="white" opacity="0.3"/>
+                <circle cx="42" cy="59" r="2.5" fill="white" opacity="0.5"/>
+                <!-- Collar -->
+                <path d="M42 50 L50 56 L58 50" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="doctor-specialty-badge pink">Gynecology</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. S. Radha</h3>
+            <p class="doctor-degree">MS (OBG), DNB</p>
+            <p class="doctor-specialty">Obstetrician &amp; Gynaecologist</p>
+            <div class="doctor-tags">
+              <span class="tag pink">High-Risk Pregnancy</span>
+              <span class="tag pink">Laparoscopy</span>
+              <span class="tag pink">Deliveries</span>
+            </div>
+            <p class="doctor-desc">Experienced in managing high-risk pregnancies and advanced laparoscopic gynaecological procedures, committed to safe and compassionate women's healthcare.</p>
+            <a href="#appointment" class="btn btn-primary btn-sm doctor-btn pink">Book Appointment</a>
+          </div>
+        </div>
+
+        <!-- Dr. G. Prakash Rao -->
+        <div class="doctor-card">
+          <div class="doctor-photo orange">
+            <div class="doctor-avatar-large">
+              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#fff3e0"/>
+                <!-- Head -->
+                <circle cx="50" cy="35" r="18" fill="#e65100"/>
+                <!-- Body/coat -->
+                <path d="M34 60 C34 52 38 48 50 48 C62 48 66 52 66 60 L66 72 C66 78 62 82 50 82 C38 82 34 78 34 72Z" fill="#e65100" opacity="0.85"/>
+                <rect x="46" y="48" width="8" height="34" rx="1" fill="white" opacity="0.3"/>
+                <!-- Surgical tools icon -->
+                <line x1="40" y1="57" x2="40" y2="72" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+                <circle cx="40" cy="56" r="2" fill="white" opacity="0.7"/>
+                <!-- Collar -->
+                <path d="M42 50 L50 56 L58 50" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="doctor-specialty-badge orange">Surgery</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. G. Prakash Rao</h3>
+            <p class="doctor-degree">MS (General Surgery)</p>
+            <p class="doctor-specialty">General &amp; Laparoscopic Surgeon</p>
+            <div class="doctor-tags">
+              <span class="tag orange">Laparoscopy</span>
+              <span class="tag orange">Hernia</span>
+              <span class="tag orange">GI Surgery</span>
+            </div>
+            <p class="doctor-desc">Skilled in advanced laparoscopic techniques and open surgical procedures. Specializes in minimally invasive surgery with faster recovery times.</p>
+            <a href="#appointment" class="btn btn-primary btn-sm doctor-btn orange">Book Appointment</a>
+          </div>
+        </div>
+
+        <!-- Dr. G. Kamal Hussain -->
+        <div class="doctor-card">
+          <div class="doctor-photo navy">
+            <div class="doctor-avatar-large">
+              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#e8eaf6"/>
+                <!-- Head -->
+                <circle cx="50" cy="35" r="18" fill="#1a237e"/>
+                <!-- Body/coat -->
+                <path d="M34 60 C34 52 38 48 50 48 C62 48 66 52 66 60 L66 72 C66 78 62 82 50 82 C38 82 34 78 34 72Z" fill="#1a237e" opacity="0.85"/>
+                <rect x="46" y="48" width="8" height="34" rx="1" fill="white" opacity="0.3"/>
+                <!-- Bone/joint icon -->
+                <path d="M55 58 L63 66" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+                <circle cx="55" cy="58" r="3" fill="white" opacity="0.6"/>
+                <circle cx="63" cy="66" r="3" fill="white" opacity="0.6"/>
+                <!-- Collar -->
+                <path d="M42 50 L50 56 L58 50" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="doctor-specialty-badge navy">Orthopaedics</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. G. Kamal Hussain</h3>
+            <p class="doctor-degree">MS (Orthopaedics), DNB</p>
+            <p class="doctor-specialty">Orthopaedic &amp; Spine Surgeon</p>
+            <div class="doctor-tags">
+              <span class="tag navy">Joint Replacement</span>
+              <span class="tag navy">Spine Surgery</span>
+              <span class="tag navy">Trauma</span>
+            </div>
+            <p class="doctor-desc">Expert in total knee and hip replacement surgeries and complex spine procedures. Provides comprehensive care for bone, joint, and musculoskeletal conditions.</p>
+            <a href="#appointment" class="btn btn-primary btn-sm doctor-btn navy">Book Appointment</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">What We Offer</span>
+        <h2 class="section-title">Advanced <span class="highlight">Medical Services</span></h2>
+        <p class="section-subtitle">State-of-the-art procedures and treatments across all our departments.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="16" r="8" stroke="#1a6ca8" stroke-width="2"/><path d="M15 23 C12 24 8 27 8 32 L32 32 C32 27 28 24 25 23" stroke="#1a6ca8" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="16" r="4" fill="#1a6ca8" opacity="0.3"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Phacoemulsification (Phaco) Surgery</h4>
+            <p>Modern cataract removal with intraocular lens implant for rapid vision recovery.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M8 32 L16 20 L20 26 L24 18 L32 32Z" stroke="#2a7d4f" stroke-width="2" stroke-linejoin="round" fill="#2a7d4f" opacity="0.15"/><circle cx="28" cy="12" r="6" stroke="#2a7d4f" stroke-width="2"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Total Joint Replacement</h4>
+            <p>Total knee and hip replacement with modern implants for lasting pain relief and mobility.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 6 L20 34" stroke="#c2185b" stroke-width="2.5" stroke-linecap="round"/><path d="M12 14 C8 14 6 18 8 22 C10 26 16 26 20 20 C24 26 30 26 32 22 C34 18 32 14 28 14 C25 14 22 16 20 20" stroke="#c2185b" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>High-Risk Obstetrics</h4>
+            <p>Specialist management of complicated pregnancies with dedicated monitoring and care.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" stroke="#e65100" stroke-width="2"/><path d="M14 20 L18 24 L26 16" stroke="#e65100" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Laparoscopic Surgery</h4>
+            <p>Minimally invasive keyhole surgery for cholecystectomy, hernia, appendix, and more.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 8 L20 32" stroke="#0d7377" stroke-width="3"/><rect x="14" y="10" width="12" height="5" rx="2" fill="#0d7377" opacity="0.6"/><rect x="14" y="17" width="12" height="5" rx="2" fill="#0d7377" opacity="0.6"/><rect x="14" y="24" width="12" height="5" rx="2" fill="#0d7377" opacity="0.5"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Spine Surgery</h4>
+            <p>Microsurgical disc procedures and spinal fusion for back pain and neurological symptoms.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="#7b1fa2" stroke-width="2"/><path d="M14 20 C14 16 17 14 20 14 C23 14 26 16 26 20 C26 24 23 26 20 26 C17 26 14 24 14 20Z" fill="#7b1fa2" opacity="0.2"/><circle cx="20" cy="20" r="4" fill="#7b1fa2" opacity="0.6"/><path d="M20 8 L20 11" stroke="#7b1fa2" stroke-width="2" stroke-linecap="round"/><path d="M20 29 L20 32" stroke="#7b1fa2" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Retina &amp; Diabetic Care</h4>
+            <p>Laser photocoagulation, intravitreal injections for diabetic retinopathy and macular conditions.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M10 20 L14 20 L17 12 L20 28 L23 18 L26 22 L30 22" stroke="#e53935" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Intensive Care (ICU)</h4>
+            <p>Advanced critical care monitoring with ventilator support and round-the-clock specialist oversight.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="12" r="6" stroke="#1a6ca8" stroke-width="2"/><path d="M10 34 C10 26 14 22 20 22 C26 22 30 26 30 34" stroke="#1a6ca8" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="12" r="3" fill="#1a6ca8" opacity="0.3"/><path d="M20 18 L20 22" stroke="#1a6ca8" stroke-width="2"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Neonatal &amp; NICU Care</h4>
+            <p>Specialized neonatal intensive care for premature infants and high-risk newborns.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 6 L24 14 L34 14 L26 20 L29 30 L20 24 L11 30 L14 20 L6 14 L16 14Z" stroke="#f57c00" stroke-width="2" stroke-linejoin="round" fill="#f57c00" opacity="0.15"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Trauma &amp; Fracture Care</h4>
+            <p>Emergency fracture fixation and trauma management with modern implants and rehabilitation.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="8" width="24" height="24" rx="4" stroke="#2a7d4f" stroke-width="2"/><path d="M14 20 L18 24 L26 16" stroke="#2a7d4f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Diabetes &amp; Endocrine Care</h4>
+            <p>Comprehensive diabetes management addressing complications including diabetic eye and foot care.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M12 28 C8 24 8 16 12 12 L16 16 C14 18 14 22 16 24Z" fill="#c2185b" opacity="0.3" stroke="#c2185b" stroke-width="1.5"/><path d="M28 28 C32 24 32 16 28 12 L24 16 C26 18 26 22 24 24Z" fill="#c2185b" opacity="0.3" stroke="#c2185b" stroke-width="1.5"/><ellipse cx="20" cy="20" rx="6" ry="8" stroke="#c2185b" stroke-width="2"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Gynaecological Laparoscopy</h4>
+            <p>Minimally invasive procedures for fibroids, cysts, endometriosis, and hysterectomy.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="13" stroke="#1a237e" stroke-width="2"/><path d="M15 25 C15 22 17 20 20 20 C23 20 25 22 25 25" stroke="#1a237e" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="15" r="4" fill="#1a237e" opacity="0.5"/></svg>
+          </div>
+          <div class="service-text">
+            <h4>Paediatric Surgery</h4>
+            <p>Surgical correction of congenital and acquired conditions in neonates, infants, and children.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═════════════════════════════════════════ -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Patient Stories</span>
+        <h2 class="section-title">What Our <span class="highlight">Patients Say</span></h2>
+        <p class="section-subtitle">Real experiences from families we have had the privilege to care for.</p>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">"My premature baby was admitted to the NICU and Dr. Jagadish Babu and his team provided exceptional care. The nurses were attentive and the facilities were excellent. My baby is healthy today thanks to Royal Hospital."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div class="testimonial-author-info">
+              <strong>Sunita Reddy</strong>
+              <span>Ongole</span>
+              <span class="testimonial-dept">Pediatrics &amp; NICU</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">"Dr. Sravana Sudhamayi performed my cataract surgery using Phaco technique. It was painless, fast, and I could see clearly within hours. The entire ophthalmology team was professional and caring throughout."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">VM</div>
+            <div class="testimonial-author-info">
+              <strong>Venkata Murthy</strong>
+              <span>Chirala</span>
+              <span class="testimonial-dept">Ophthalmology</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">"My knee replacement was done by Dr. Kamal Hussain. I was walking with minimal support within 3 days. The physiotherapy guidance and follow-up care at Royal was outstanding. I highly recommend them."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">KR</div>
+            <div class="testimonial-author-info">
+              <strong>Krishnaiah Rao</strong>
+              <span>Kandukur</span>
+              <span class="testimonial-dept">Orthopaedics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Schemes / Insurance Section -->
+  <section class="section schemes-section" id="schemes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Cashless Treatment</span>
+        <h2 class="section-title">Accepted <span class="highlight">Health Schemes</span></h2>
+        <p class="section-subtitle">We believe quality healthcare should be accessible to all. We proudly accept the following government and insurance schemes.</p>
+      </div>
+
+      <div class="schemes-grid">
+        <div class="scheme-card aarogyasri">
+          <div class="scheme-icon">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="38" fill="#e8f5e9" stroke="#2a7d4f" stroke-width="2"/>
+              <!-- NTR Vaidya Seva Trust emblem -->
+              <path d="M40 15 L46 28 L60 28 L49 36 L53 50 L40 42 L27 50 L31 36 L20 28 L34 28Z" fill="#2a7d4f" opacity="0.8"/>
+              <circle cx="40" cy="35" r="8" fill="white" opacity="0.9"/>
+              <path d="M37 38 L40 34 L43 38" stroke="#2a7d4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M35 35 L40 30 L45 35" fill="#2a7d4f" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="scheme-info">
+            <h3>Dr Nandamuri Taraka Rama Rao Vaidya Seva Trust</h3>
+            <p>Government of Andhra Pradesh's flagship health scheme providing cashless treatment for BPL families.</p>
+            <ul class="scheme-features">
+              <li>Cashless hospitalisation</li>
+              <li>Covers major surgeries</li>
+              <li>All BPL card holders eligible</li>
+            </ul>
+            <span class="scheme-badge-tag">AP Government Scheme</span>
+          </div>
+        </div>
+
+        <div class="scheme-card ehs">
+          <div class="scheme-icon">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="38" fill="#e3f2fd" stroke="#1a6ca8" stroke-width="2"/>
+              <!-- Shield with EHS -->
+              <path d="M40 16 L58 24 L58 40 C58 52 50 62 40 66 C30 62 22 52 22 40 L22 24Z" fill="#1a6ca8" opacity="0.8"/>
+              <path d="M33 40 L37 44 L47 34" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="40" y="72" text-anchor="middle" fill="#1a6ca8" font-size="9" font-weight="700">EHS</text>
+            </svg>
+          </div>
+          <div class="scheme-info">
+            <h3>Employee Health Scheme (EHS)</h3>
+            <p>Comprehensive health coverage for AP State Government employees and their dependents.</p>
+            <ul class="scheme-features">
+              <li>State govt. employees covered</li>
+              <li>Family members included</li>
+              <li>Cashless &amp; reimbursement</li>
+            </ul>
+            <span class="scheme-badge-tag ehs-tag">AP Employee Scheme</span>
+          </div>
+        </div>
+
+        <div class="scheme-card insurance">
+          <div class="scheme-icon">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="38" fill="#fce4ec" stroke="#c2185b" stroke-width="2"/>
+              <!-- Health insurance symbol -->
+              <rect x="22" y="28" width="36" height="28" rx="4" fill="#c2185b" opacity="0.8"/>
+              <rect x="22" y="28" width="36" height="10" rx="4" fill="#c2185b"/>
+              <!-- Cross on card -->
+              <rect x="36" y="38" width="8" height="18" rx="2" fill="white"/>
+              <rect x="28" y="44" width="24" height="8" rx="2" fill="white"/>
+              <!-- Chip -->
+              <rect x="26" y="32" width="12" height="8" rx="2" fill="white" opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="scheme-info">
+            <h3>Private Insurance</h3>
+            <p>We work with leading private insurance providers for cashless and reimbursement treatment.</p>
+            <ul class="scheme-features">
+              <li>Star Health Insurance</li>
+              <li>New India Assurance</li>
+              <li>United India Insurance</li>
+            </ul>
+            <span class="scheme-badge-tag insurance-tag">Multiple Insurers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="schemes-cta">
+        <p>Not sure if you're covered? Call us and we'll help verify your eligibility instantly.</p>
+        <a href="tel:08592283338" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+          Call: 08592-283338
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section class="section appointment-section" id="appointment">
+    <div class="container">
+      <div class="appointment-grid">
+        <div class="appointment-info">
+          <span class="section-badge light">Book Appointment</span>
+          <h2 class="section-title light">Ready to Meet Our <span class="highlight-light">Specialists?</span></h2>
+          <p>Schedule your consultation today. Our team is ready to provide you with the best possible care, quickly and conveniently.</p>
+          <div class="appointment-highlights">
+            <div class="appt-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              Same-day appointments available
+            </div>
+            <div class="appt-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              All specialties under one roof
+            </div>
+            <div class="appt-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              NTR Vaidya Seva &amp; EHS accepted
+            </div>
+            <div class="appt-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              24/7 Emergency services
+            </div>
+          </div>
+          <div class="appt-contact-direct">
+            <a href="tel:08592283338" class="appt-phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+              08592-283338
+            </a>
+            <span class="appt-or">or fill the form</span>
+          </div>
+        </div>
+
+        <div class="appointment-form-wrap">
+          <form class="appointment-form" id="appointmentForm" novalidate>
+            <h3>Book Your Appointment</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="patientName">Full Name *</label>
+                <input type="text" id="patientName" name="patientName" placeholder="Enter your name" required />
+              </div>
+              <div class="form-group">
+                <label for="patientPhone">Phone Number *</label>
+                <input type="tel" id="patientPhone" name="patientPhone" placeholder="Your mobile number" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="department">Department *</label>
+              <select id="department" name="department" required>
+                <option value="" disabled selected>Select Department</option>
+                <option value="pediatrics">Pediatrics &amp; NICU</option>
+                <option value="ophthalmology">Ophthalmology &amp; Retina</option>
+                <option value="gynecology">Obstetrics &amp; Gynecology</option>
+                <option value="surgery">General &amp; Laparoscopic Surgery</option>
+                <option value="orthopaedics">Orthopaedics &amp; Spine Surgery</option>
+                <option value="emergency">Emergency / Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appointmentDate">Preferred Date</label>
+                <input type="date" id="appointmentDate" name="appointmentDate" />
+              </div>
+              <div class="form-group">
+                <label for="appointmentTime">Preferred Time</label>
+                <select id="appointmentTime" name="appointmentTime">
+                  <option value="">Select Time</option>
+                  <option value="morning">Morning (9am – 12pm)</option>
+                  <option value="afternoon">Afternoon (12pm – 4pm)</option>
+                  <option value="evening">Evening (4pm – 7pm)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Brief Description (Optional)</label>
+              <textarea id="message" name="message" rows="3" placeholder="Describe your symptoms or reason for visit..."></textarea>
+            </div>
+            <div class="form-group scheme-check">
+              <label class="checkbox-label" for="aarogyasriCheck">
+                <input type="checkbox" id="aarogyasriCheck" name="aarogyasri" />
+                <span>I am an NTR Vaidya Seva / EHS beneficiary</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Confirm Appointment Request
+            </button>
+            <p class="form-note">Our team will call you back within 2 hours to confirm your appointment.</p>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <svg viewBox="0 0 80 80" fill="none" width="70" height="70">
+              <circle cx="40" cy="40" r="38" fill="#e8f5e9" stroke="#2a7d4f" stroke-width="3"/>
+              <path d="M24 40 L34 50 L56 28" stroke="#2a7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>Appointment Requested!</h3>
+            <p>Thank you. Our team will call you shortly to confirm the details.</p>
+            <p><strong>For urgent needs, call: <a href="tel:08592283338">08592-283338</a></strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Find Us</span>
+        <h2 class="section-title">Location &amp; <span class="highlight">Contact</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-cards">
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div>
+              <h4>Address</h4>
+              <p>Royal Multi Speciality Hospital<br/>Door No: 37-1-169/40/1,<br/>Sundarayya Bhavan Road,<br/>Ongole, Prakasam Dt., Andhra Pradesh</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:08592283338" class="contact-link">08592-283338</a>
+              <p class="contact-sub">Emergency &amp; Appointments</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div>
+              <h4>Hours</h4>
+              <p>OPD: Mon – Sat, 9:00 AM – 7:00 PM</p>
+              <p><strong>Emergency: 24 Hours / 7 Days</strong></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:info@royalhospitalongole.com" class="contact-link">info@royalhospitalongole.com</a>
+            </div>
+          </div>
+
+          <div class="directions-btn-wrap">
+            <a href="https://share.google/xT2Zc0UHozXeb6X9w" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Get Directions on Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4560.333564423753!2d80.03981929999999!3d15.5114939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4b01a65ffa4fcd%3A0xb3058c69ba9cfce8!2sROYAL%20MULTISPECIALITY%20HOSPITAL!5e1!3m2!1sen!2sin!4v1774268144066!5m2!1sen!2sin"
+            width="100%"
+            height="420"
+            style="border:0; border-radius:12px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Royal Multi Speciality Hospital Location">
+          </iframe>
+          <div class="map-overlay-info">
+            <strong>Royal Multi Speciality Hospital</strong>
+            <span>37-1-169/40/1, Sundarayya Bhavan Road, Ongole</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <div class="logo-icon small">
+                <img src="royal ssh.png" alt="Royal Multi Speciality Hospital Logo" class="logo-img" />
+              </div>
+              <div>
+                <span class="footer-logo-royal">ROYAL</span>
+                <span class="footer-logo-name">MULTI SPECIALITY HOSPITAL</span>
+                <span class="footer-logo-tagline">We care with Love</span>
+              </div>
+            </div>
+            <p class="footer-about-text">Providing compassionate, expert healthcare to the people of Ongole and the Prakasam district since establishment. Advanced care, delivered with a human touch.</p>
+            <div class="footer-contact-quick">
+              <a href="tel:08592283338" class="footer-phone-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.06 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+                08592-283338
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-links-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#specialties">Specialties</a></li>
+              <li><a href="#doctors">Our Doctors</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#schemes">Health Schemes</a></li>
+              <li><a href="#appointment">Book Appointment</a></li>
+              <li><a href="#contact">Contact &amp; Location</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h5>Our Specialties</h5>
+            <ul>
+              <li><a href="#pediatrics">Pediatrics &amp; NICU</a></li>
+              <li><a href="#ophthalmology">Ophthalmology &amp; Retina</a></li>
+              <li><a href="#gynecology">Obstetrics &amp; Gynecology</a></li>
+              <li><a href="#surgery">General &amp; Lap Surgery</a></li>
+              <li><a href="#orthopaedics">Orthopaedics &amp; Spine</a></li>
+              <li><a href="#emergency">Emergency &amp; ICU</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h5>Accepted Schemes</h5>
+            <div class="footer-schemes">
+              <div class="footer-scheme-pill">Dr NTR Vaidya Seva Trust</div>
+              <div class="footer-scheme-pill">EHS (Employees)</div>
+              <div class="footer-scheme-pill">Star Health</div>
+              <div class="footer-scheme-pill">New India Assurance</div>
+              <div class="footer-scheme-pill">United India</div>
+            </div>
+            <h5 style="margin-top:1.5rem;">Emergency</h5>
+            <div class="footer-emergency-box">
+              <span class="pulse-dot"></span>
+              <div>
+                <strong>24/7 Emergency</strong>
+                <a href="tel:08592283338">08592-283338</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Royal Multi Speciality Hospital, Ongole. All rights reserved.</p>
+        <p>Door No: 37-1-169/40/1, Sundarayya Bhavan Road, Ongole, Prakasam Dt., Andhra Pradesh | Ph: 08592-283338</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/919052283338" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <noscript><p style="text-align:center;padding:1rem;background:#fff3cd;color:#856404;">JavaScript is required for the interactive features. Please enable it in your browser settings.</p></noscript>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1057 @@
+/* ============================================================
+   PREMIUM STYLESHEET — Royal Multi Speciality Hospital
+   Transforms every component to luxury-medical-website standard
+   Load order: style.css → advanced.css → premium.css
+   ============================================================ */
+
+
+/* ───────────────────────────────────────────────────────────
+   1. PREMIUM DESIGN TOKENS
+─────────────────────────────────────────────────────────── */
+:root {
+  /* Gold accent palette */
+  --p-gold:        #c49a2a;
+  --p-gold-lt:     #f0d47e;
+  --p-gold-xlt:    #fef7e6;
+  --p-gold-dk:     #9e7414;
+
+  /* Deep backgrounds */
+  --p-deep:        #040d18;
+  --p-deep-2:      #071420;
+
+  /* Layered shadows — the heart of premium depth */
+  --p-sh-xs:       0 1px 2px rgba(0,0,0,.04);
+  --p-sh-sm:       0 2px 8px rgba(0,0,0,.06),  0 1px 2px rgba(0,0,0,.04);
+  --p-sh-card:     0 1px 1px rgba(0,0,0,.03),
+                   0 4px 12px rgba(0,0,0,.06),
+                   0 16px 32px rgba(0,0,0,.04),
+                   inset 0 1px 0 rgba(255,255,255,.85);
+  --p-sh-hover:    0 2px 4px rgba(0,0,0,.04),
+                   0 12px 32px rgba(14,76,150,.14),
+                   0 32px 64px rgba(14,76,150,.08);
+  --p-sh-hover-g:  0 2px 4px rgba(0,0,0,.04),
+                   0 12px 32px rgba(42,125,79,.14),
+                   0 32px 64px rgba(42,125,79,.08);
+  --p-sh-gold:     0 4px 20px rgba(196,154,42,.28),
+                   0 1px 4px rgba(196,154,42,.12);
+
+  /* Premium gradients */
+  --p-grad-gold:   linear-gradient(135deg, #a67318 0%, #f0d47e 48%, #a67318 100%);
+  --p-grad-card:   linear-gradient(155deg, #ffffff 0%, #f7fbff 100%);
+  --p-grad-section:linear-gradient(160deg, #f6f9ff 0%, #f0f8f4 100%);
+  --p-grad-deep:   linear-gradient(160deg, #040d18 0%, #081a38 45%, #05160e 100%);
+
+  /* Sync header height with premium 76px header */
+  --header-h: 76px;
+
+  /* Spring easing for satisfying hovers */
+  --p-ease-spring: cubic-bezier(.34,1.56,.64,1);
+  --p-ease-out:    cubic-bezier(.22,1,.36,1);
+
+  /* Refined transitions */
+  --p-t:  .3s var(--p-ease-out);
+  --p-ts: .45s var(--p-ease-spring);
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   2. BASE QUALITY
+─────────────────────────────────────────────────────────── */
+body {
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'kern' 1, 'liga' 1;
+}
+
+/* Premium scrollbar */
+::-webkit-scrollbar            { width: 5px; }
+::-webkit-scrollbar-track      { background: #f1f5f9; }
+::-webkit-scrollbar-thumb      {
+  background: linear-gradient(180deg, var(--blue) 0%, var(--green) 100%);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--blue-dark); }
+
+/* Refined text selection */
+::selection {
+  background: rgba(26,108,168,.13);
+  color: var(--blue-dark);
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   3. EMERGENCY BANNER
+─────────────────────────────────────────────────────────── */
+.emergency-banner {
+  background: linear-gradient(90deg, #7b0000 0%, #c62828 35%, #d32f2f 65%, #7b0000 100%);
+  background-size: 250% 100%;
+  animation: premBannerGlow 10s ease infinite;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+@keyframes premBannerGlow {
+  0%,100% { background-position: 0% 0; }
+  50%      { background-position: 100% 0; }
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   4. HEADER — refined, elevated
+─────────────────────────────────────────────────────────── */
+.header {
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid rgba(26,108,168,.07);
+  box-shadow: 0 1px 0 rgba(0,0,0,.04);
+  height: 76px;
+  display: flex;
+  align-items: center;
+}
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.header.scrolled {
+  background: rgba(255,255,255,.99);
+  box-shadow: 0 2px 0 rgba(26,108,168,.06),
+              0 4px 24px rgba(0,0,0,.07);
+}
+/* Logo image sizing — constrain the icon container, not overflow:hidden on header */
+.logo-icon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo-img {
+  width: 60px;
+  height: 60px;
+  max-width: 60px;
+  max-height: 60px;
+  object-fit: contain;
+  display: block;
+}
+.logo-icon.small {
+  width: 42px;
+  height: 42px;
+}
+.logo-icon.small .logo-img {
+  width: 42px;
+  height: 42px;
+  max-width: 42px;
+  max-height: 42px;
+}
+.logo-royal {
+  font-size: 1.18rem;
+  letter-spacing: .09em;
+  background: linear-gradient(135deg, #b71c1c 0%, #e53935 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.logo-hospital { letter-spacing: .13em; color: var(--blue); }
+
+/* Nav — animated gradient underline */
+.nav { gap: .05rem; }
+.nav a {
+  font-size: .86rem;
+  font-weight: 500;
+  letter-spacing: .01em;
+  color: #374151;
+  padding: .55rem .9rem;
+  position: relative;
+  overflow: hidden;
+}
+.nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 2px; left: 50%; right: 50%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  border-radius: 1px;
+  transition: left .28s var(--p-ease-out), right .28s var(--p-ease-out);
+}
+.nav a:hover,
+.nav a.active { color: var(--blue); background: none; }
+.nav a:hover::after,
+.nav a.active::after { left: .75rem; right: .75rem; }
+
+/* Header CTA button — prominent */
+.header-actions .btn-outline {
+  font-size: .82rem;
+  letter-spacing: .03em;
+  border-width: 1.5px;
+  border-radius: 8px;
+  padding: .5rem 1.2rem;
+}
+.header-actions .btn-outline:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26,108,168,.28);
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   5. BUTTONS — premium gradient + glow
+─────────────────────────────────────────────────────────── */
+.btn {
+  letter-spacing: .02em;
+  transition: transform var(--p-t), box-shadow var(--p-t),
+              background var(--p-t), border-color var(--p-t);
+}
+.btn-primary {
+  background: linear-gradient(145deg, #33915e 0%, var(--green) 50%, #1c6339 100%);
+  background-size: 200% 100%;
+  background-position: 0% 0;
+  border: none;
+  box-shadow: 0 2px 12px rgba(42,125,79,.28),
+              inset 0 1px 0 rgba(255,255,255,.18);
+}
+.btn-primary:hover {
+  background-position: 100% 0;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(42,125,79,.42),
+              inset 0 1px 0 rgba(255,255,255,.15);
+}
+.btn-primary:active { transform: translateY(-1px); }
+
+.btn-outline {
+  border-width: 1.5px;
+}
+.btn-outline:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26,108,168,.28);
+}
+.btn-ghost {
+  border-width: 1.5px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.btn-ghost:hover {
+  background: rgba(255,255,255,.22);
+  transform: translateY(-2px);
+}
+
+/* Scroll progress — tri-color */
+.scroll-progress {
+  background: linear-gradient(90deg, var(--blue), var(--green), #c49a2a, var(--blue));
+  background-size: 300% 100%;
+  animation: gradientShift 5s ease infinite;
+  height: 3px;
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   6. HERO — cinematic, dramatic
+─────────────────────────────────────────────────────────── */
+.hero {
+  height: clamp(520px,
+    calc(100vh - var(--header-h) - var(--banner-h)),
+    860px);
+  /* Fallback bg so controls area is never white */
+  background: linear-gradient(135deg, #0a3d62 0%, #1a6ca8 50%, #145a8c 100%);
+}
+@supports (height: 100svh) {
+  .hero {
+    height: clamp(520px,
+      calc(100svh - var(--header-h) - var(--banner-h)),
+      860px);
+  }
+}
+/* Ensure hero-slider fills entire hero height */
+.hero-slider {
+  position: absolute;
+  inset: 0;
+  height: auto;
+}
+.hero-slide-content h1 {
+  font-size: clamp(2rem, 5.5vw, 4.2rem);
+  font-weight: 800;
+  letter-spacing: -.03em;
+  line-height: 1.08;
+  text-shadow: 0 4px 40px rgba(0,0,0,.45);
+}
+.hero-slide-content h1 em {
+  letter-spacing: -.01em;
+}
+.hero-slide-content p {
+  font-size: clamp(.9rem, 1.8vw, 1.1rem);
+  line-height: 1.82;
+  color: rgba(255,255,255,.92);
+  max-width: 520px;
+}
+.hero-badge {
+  font-size: .68rem;
+  letter-spacing: .18em;
+  padding: .38rem 1.1rem;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.22);
+  box-shadow: 0 4px 16px rgba(0,0,0,.25),
+              inset 0 1px 0 rgba(255,255,255,.12);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.hero-actions { gap: 1rem; }
+.hero-actions .btn-lg {
+  padding: 1rem 2.4rem;
+  font-size: 1rem;
+}
+.hero-actions .btn-primary {
+  box-shadow: 0 4px 20px rgba(42,125,79,.55),
+              inset 0 1px 0 rgba(255,255,255,.22);
+}
+.hero-actions .btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(42,125,79,.55);
+}
+/* Premium stat cards in hero visual */
+.hero-stat-card {
+  padding: 1.25rem 2rem;
+  border-radius: 14px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+  box-shadow: 0 8px 32px rgba(0,0,0,.25),
+              inset 0 1px 0 rgba(255,255,255,.15);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  transition: transform var(--p-ts), background var(--p-t);
+}
+.hero-stat-card:hover {
+  transform: translateY(-4px) scale(1.03);
+  background: rgba(255,255,255,.18);
+}
+.hero-stat-number {
+  font-size: 2.2rem;
+  letter-spacing: -.03em;
+  background: linear-gradient(135deg, #fff 0%, #86efac 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-stat-label { letter-spacing: .08em; }
+
+/* Slider controls — push up from bottom edge */
+.hero-controls {
+  bottom: 2.5rem;
+  gap: 1rem;
+}
+
+/* Premium slider arrows */
+.hero-prev, .hero-next {
+  width: 40px;
+  height: 40px;
+  font-size: 1.4rem;
+  background: rgba(255,255,255,.25);
+  border: 1px solid rgba(255,255,255,.35);
+  box-shadow: 0 4px 16px rgba(0,0,0,.3),
+              inset 0 1px 0 rgba(255,255,255,.18);
+  transition: background var(--p-t), transform var(--p-ts);
+}
+.hero-prev:hover, .hero-next:hover {
+  transform: scale(1.12);
+  background: rgba(255,255,255,.4);
+}
+
+/* Slider dots — clear, well-sized */
+.hero-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.45);
+  border: 1.5px solid rgba(255,255,255,.5);
+  padding: 0;
+  margin: 0;
+  transition: all .3s ease;
+}
+.hero-dot.active {
+  width: 28px;
+  height: 10px;
+  border-radius: 5px;
+  background: #fff;
+  border-color: #fff;
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   7. QUICK LINKS BAR
+─────────────────────────────────────────────────────────── */
+.quick-links-bar {
+  background: linear-gradient(90deg, #082252 0%, #0d3378 50%, #082252 100%);
+  box-shadow: 0 4px 20px rgba(0,0,0,.25);
+}
+.quick-link {
+  font-size: .79rem;
+  letter-spacing: .025em;
+  transition: background var(--p-t), color var(--p-t);
+}
+.quick-link:hover { background: rgba(255,255,255,.13); color: #fff; }
+.quick-link.emergency { color: #fca5a5; }
+.quick-link.emergency:hover { background: rgba(185,28,28,.4); color: #fff; }
+
+
+/* ───────────────────────────────────────────────────────────
+   8. ECG DIVIDER — refined height
+─────────────────────────────────────────────────────────── */
+.ecg-divider {
+  height: 76px;
+  background: linear-gradient(180deg, #05111e 0%, var(--p-deep) 100%);
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   9. SECTION UNIVERSAL — premium spacing + decorative bar
+─────────────────────────────────────────────────────────── */
+.section { padding: 5rem 0; }
+@media (min-width: 768px)  { .section { padding: 6.5rem 0; } }
+@media (min-width: 1024px) { .section { padding: 8rem 0; } }
+
+.section-title {
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -.03em;
+  line-height: 1.15;
+}
+.section-subtitle {
+  font-size: .98rem;
+  line-height: 1.82;
+  color: var(--text-muted);
+  margin-top: .75rem;
+}
+.section-badge {
+  font-size: .68rem;
+  letter-spacing: .16em;
+  font-weight: 700;
+  padding: .35rem 1rem;
+  box-shadow: 0 1px 6px rgba(42,125,79,.12);
+}
+/* Gradient accent line below every section header */
+.section-header {
+  position: relative;
+  padding-bottom: 1.25rem;
+}
+.section-header::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 3px;
+  margin: 1.1rem auto 0;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  border-radius: 2px;
+  opacity: .65;
+}
+/* Wider bar for left-aligned headers */
+.section-header.left-align::after { margin-left: 0; }
+
+
+/* ───────────────────────────────────────────────────────────
+   10. SECTION BACKGROUNDS — premium alternating palette
+─────────────────────────────────────────────────────────── */
+.about-section         { background: linear-gradient(160deg, #f7faff 0%, #f0f9f4 100%); }
+.specialties-section   { background: linear-gradient(160deg, #f8fafc 0%, #f2f8fb 100%); }
+.doctors-section       { background: linear-gradient(160deg, #f9fafb 0%, #eef5fd 100%); }
+.services-section      { background: linear-gradient(160deg, #f8fafc 0%, #f5f9f8 100%); }
+.testimonials-section  { background: linear-gradient(160deg, #eef5fd 0%, #f0f9f4 100%); }
+.schemes-section       { background: linear-gradient(160deg, #fafbff 0%, #f5fff8 100%); }
+.contact-section       { background: linear-gradient(160deg, #f8fafc 0%, #f4f8fd 100%); }
+.why-section           { background: linear-gradient(160deg, #fafbff 0%, #f5fbf6 100%); }
+
+
+/* ───────────────────────────────────────────────────────────
+   11. STATS SECTION
+─────────────────────────────────────────────────────────── */
+.stats-section {
+  background: var(--p-grad-deep);
+  background-size: 300% 300%;
+}
+.stat-card {
+  border-radius: 22px;
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.07);
+  padding: 2.2rem 0.75rem;
+  transition: transform var(--p-ts), background var(--p-t), box-shadow var(--p-t);
+}
+.stat-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: rgba(255,255,255,.1);
+  box-shadow: 0 24px 60px rgba(0,0,0,.45),
+              0 0 0 1px rgba(255,255,255,.1);
+}
+.stat-card::before { background: linear-gradient(90deg, var(--blue), var(--green)); }
+.stat-card:hover::before { opacity: 1; }
+.stat-number {
+  font-size: clamp(1.8rem, 3.8vw, 2.6rem);
+  letter-spacing: -.03em;
+  background: linear-gradient(135deg, #ffffff 0%, #86efac 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  overflow: visible;
+}
+.stat-number .suffix {
+  background: linear-gradient(135deg, #86efac, #4ade80);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.stat-icon {
+  width: 58px; height: 58px;
+  border-radius: 17px;
+  background: linear-gradient(145deg, rgba(255,255,255,.13), rgba(255,255,255,.06));
+  border: 1px solid rgba(255,255,255,.1);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12);
+}
+.stat-icon svg { width: 26px; height: 26px; }
+.stat-label {
+  font-size: .72rem;
+  letter-spacing: .12em;
+  color: rgba(255,255,255,.55);
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   12. ABOUT SECTION
+─────────────────────────────────────────────────────────── */
+.about-logo-large {
+  border-radius: 28px;
+  background: linear-gradient(145deg, #f0fdf4 0%, #ffffff 60%, #f0f7ff 100%);
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(42,125,79,.1);
+  padding: 2.5rem 2.5rem 3rem;
+}
+.about-badge {
+  background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+  box-shadow: 0 4px 16px rgba(26,108,168,.35),
+              inset 0 1px 0 rgba(255,255,255,.18);
+  font-size: .76rem;
+  letter-spacing: .06em;
+  padding: .5rem 1.2rem;
+}
+.about-lead {
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: #475569;
+}
+.value-item {
+  padding: .9rem 1rem;
+  border-radius: 14px;
+  background: rgba(255,255,255,.75);
+  border: 1px solid rgba(226,232,240,.55);
+  box-shadow: var(--p-sh-xs);
+  transition: transform var(--p-t), box-shadow var(--p-t);
+}
+.value-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--p-sh-sm);
+}
+.value-icon {
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   13. TRUST STRIP
+─────────────────────────────────────────────────────────── */
+.trust-strip {
+  background: linear-gradient(90deg, var(--p-deep) 0%, #081628 50%, var(--p-deep) 100%);
+  padding: 1.4rem 0;
+  border-top: 1px solid rgba(255,255,255,.04);
+  border-bottom: 1px solid rgba(255,255,255,.04);
+}
+.trust-item strong {
+  background: linear-gradient(135deg, #fff 0%, #bfdbfe 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.trust-item svg { opacity: .65; }
+
+
+/* ───────────────────────────────────────────────────────────
+   14. SPECIALTY CARDS
+─────────────────────────────────────────────────────────── */
+.specialty-card {
+  background: var(--p-grad-card);
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(226,232,240,.55);
+  border-radius: 22px;
+  padding: 1.75rem;
+  transition: transform var(--p-ts), box-shadow var(--p-t), border-color var(--p-t);
+}
+.specialty-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: var(--p-sh-hover);
+  border-color: rgba(26,108,168,.12);
+}
+.specialty-card::after {
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  border-radius: 0;
+  top: 0;
+}
+.specialty-card:hover::after { opacity: 1; }
+.specialty-icon-wrap {
+  width: 62px; height: 62px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.07);
+  transition: transform var(--p-ts), box-shadow var(--p-t);
+}
+.specialty-card:hover .specialty-icon-wrap {
+  transform: scale(1.1) rotate(-5deg);
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.specialty-card h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.specialty-card p { font-size: .84rem; line-height: 1.7; }
+
+/* Featured (Emergency) specialty card */
+.specialty-card.featured {
+  background: linear-gradient(145deg, #fff5f5 0%, #fff 60%);
+  border-color: rgba(198,40,40,.2);
+}
+.specialty-card.featured::after {
+  background: linear-gradient(90deg, #c62828, #e53935);
+  opacity: 1;
+}
+.specialty-card.featured:hover { box-shadow: 0 12px 40px rgba(198,40,40,.18), 0 4px 12px rgba(0,0,0,.06); }
+
+
+/* ───────────────────────────────────────────────────────────
+   15. DOCTOR CARDS
+─────────────────────────────────────────────────────────── */
+.doctors-section .section-subtitle { margin-bottom: .25rem; }
+.doctor-card {
+  background: var(--p-grad-card);
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(226,232,240,.55);
+  border-radius: 24px;
+  overflow: hidden;
+  transition: transform var(--p-ts), box-shadow var(--p-t);
+  position: relative;
+}
+.doctor-card:hover {
+  transform: translateY(-12px);
+  box-shadow: var(--p-sh-hover-g);
+}
+/* Premium gradient ribbon at top */
+.doctor-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  z-index: 2;
+}
+.doctor-photo {
+  height: 195px;
+  border-radius: 0;
+  margin: 0;
+  box-shadow: none;
+  transition: transform var(--p-t);
+}
+.doctor-card:hover .doctor-photo { transform: scale(1.03); }
+.doctor-body { padding: 1.4rem; }
+.doctor-name {
+  font-size: 1.06rem;
+  font-weight: 800;
+  letter-spacing: -.015em;
+}
+.doctor-degree { font-size: .8rem; letter-spacing: .01em; }
+.tag {
+  font-size: .65rem;
+  letter-spacing: .04em;
+  padding: .24rem .65rem;
+  border-radius: 100px;
+  font-weight: 700;
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   16. WHY CHOOSE ROYAL
+─────────────────────────────────────────────────────────── */
+.why-card {
+  background: var(--p-grad-card);
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(226,232,240,.55);
+  border-radius: 20px;
+  padding: 1.6rem;
+}
+.why-card::after {
+  /* Keep the gradient overlay from advanced.css but override radius */
+  border-radius: 20px;
+}
+.why-card:hover {
+  box-shadow: var(--p-sh-hover);
+}
+.why-icon-wrap {
+  width: 52px; height: 52px;
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,.07);
+  flex-shrink: 0;
+}
+.why-text h4 {
+  font-size: .92rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.why-text p { font-size: .8rem; line-height: 1.6; }
+
+
+/* ───────────────────────────────────────────────────────────
+   17. SERVICE ITEMS
+─────────────────────────────────────────────────────────── */
+.service-item {
+  background: var(--p-grad-card);
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(226,232,240,.55);
+  border-radius: 18px;
+  padding: 1.35rem;
+  transition: transform var(--p-ts), box-shadow var(--p-t), border-color var(--p-t);
+}
+.service-item:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--p-sh-hover);
+  border-color: rgba(26,108,168,.12);
+}
+.service-icon {
+  width: 42px; height: 42px;
+  flex-shrink: 0;
+}
+.service-text h4 {
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   18. TESTIMONIALS
+─────────────────────────────────────────────────────────── */
+.testimonials-section {
+  background: linear-gradient(160deg, #eef5fd 0%, #f0f9f4 60%, #eef5fd 100%);
+}
+.testimonial-card {
+  background: var(--p-grad-card);
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(226,232,240,.55);
+  border-radius: 24px;
+  padding: 2.25rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--p-ts), box-shadow var(--p-t);
+}
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--p-sh-hover);
+}
+/* Premium large quote mark */
+.testimonial-card::after {
+  content: '\201C';
+  font-family: 'Playfair Display', Georgia, serif;
+  position: absolute;
+  top: .25rem; right: 1.5rem;
+  font-size: 7rem;
+  line-height: 1;
+  color: var(--blue);
+  opacity: .06;
+  pointer-events: none;
+}
+/* Gradient top border */
+.testimonial-card::before {
+  border-radius: 24px 24px 0 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+}
+.testimonial-text {
+  font-size: .93rem;
+  line-height: 1.8;
+  color: #4b5563;
+}
+.testimonial-author-info strong { font-size: .88rem; letter-spacing: -.01em; }
+.star { font-size: 1rem; }
+.testimonial-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  box-shadow: 0 3px 12px rgba(0,0,0,.12);
+  background: linear-gradient(145deg, var(--blue), var(--green));
+  font-size: .85rem;
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   19. SCHEME CARDS
+─────────────────────────────────────────────────────────── */
+.scheme-card {
+  box-shadow: var(--p-sh-card);
+  border-radius: 24px;
+  padding: 2rem;
+  transition: transform var(--p-ts), box-shadow var(--p-t);
+  overflow: hidden;
+}
+.scheme-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--p-sh-hover);
+}
+.scheme-info h3 {
+  font-size: .98rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  word-break: break-word;
+  hyphens: auto;
+  line-height: 1.4;
+}
+.scheme-icon {
+  width: 76px; height: 76px;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,.1));
+}
+.scheme-badge-tag {
+  font-size: .68rem;
+  letter-spacing: .07em;
+  padding: .3rem .85rem;
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   20. APPOINTMENT SECTION & FORM
+─────────────────────────────────────────────────────────── */
+.appointment-section {
+  background: linear-gradient(145deg, #071428 0%, #0d2a5a 40%, #071e14 100%);
+  background-size: 300% 300%;
+  animation: gradientShift 20s ease infinite;
+}
+.appointment-form-wrap {
+  border-radius: 26px;
+  box-shadow: 0 32px 80px rgba(0,0,0,.2),
+              0 8px 24px rgba(0,0,0,.1),
+              inset 0 1px 0 rgba(255,255,255,.95);
+  border: 1px solid rgba(255,255,255,.92);
+  padding: 2.25rem;
+}
+.appointment-form h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+.form-group label {
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: #374151;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  border-radius: 10px;
+  border-width: 1.5px;
+  background: #f9fafb;
+  font-size: 1rem;
+  padding: .72rem 1rem;
+  transition: border-color var(--p-t), box-shadow var(--p-t), background var(--p-t);
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  background: #fff;
+  border-color: var(--green);
+  box-shadow: 0 0 0 4px rgba(42,125,79,.1);
+  outline: none;
+}
+.form-group textarea { min-height: 90px; }
+.btn-block.btn-primary {
+  padding: .9rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(42,125,79,.35),
+              inset 0 1px 0 rgba(255,255,255,.2);
+}
+/* Form success state */
+.form-success h3 { font-size: 1.3rem; }
+
+
+/* ───────────────────────────────────────────────────────────
+   21. CONTACT CARDS
+─────────────────────────────────────────────────────────── */
+.contact-card {
+  background: var(--p-grad-card);
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(226,232,240,.55);
+  border-radius: 18px;
+  padding: 1.2rem 1.4rem;
+  transition: transform var(--p-t), box-shadow var(--p-t);
+}
+.contact-card:hover {
+  transform: translateX(6px);
+  box-shadow: var(--p-sh-hover);
+}
+.contact-card-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(26,108,168,.12);
+}
+.contact-link { font-size: .9rem; font-weight: 700; }
+.directions-btn-wrap .btn-primary {
+  border-radius: 12px;
+  font-size: .9rem;
+  padding: .8rem 1.25rem;
+}
+
+/* Map container */
+.map-container {
+  border-radius: 22px;
+  box-shadow: var(--p-sh-card);
+  border: 1px solid rgba(226,232,240,.6);
+  overflow: hidden;
+}
+.map-container iframe { border-radius: 0 !important; }
+
+
+/* ───────────────────────────────────────────────────────────
+   22. FOOTER
+─────────────────────────────────────────────────────────── */
+.footer {
+  background: linear-gradient(180deg, #09162a 0%, #040d18 100%);
+}
+.footer-top { padding: 4.5rem 0 2.5rem; }
+.footer-logo-royal {
+  font-size: 1.05rem;
+  letter-spacing: .07em;
+  background: linear-gradient(135deg, #fca5a5, #f87171);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.footer-about-text { font-size: .84rem; line-height: 1.82; }
+.footer-phone-btn {
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(42,125,79,.35),
+              inset 0 1px 0 rgba(255,255,255,.15);
+  transition: transform var(--p-t), box-shadow var(--p-t);
+}
+.footer-phone-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(42,125,79,.45);
+}
+.footer-links-col h5 { font-size: .68rem; letter-spacing: .16em; }
+.footer-links-col a { font-size: .84rem; }
+.footer-links-col a:hover { color: #e2e8f0; padding-left: .4rem; }
+.footer-scheme-pill {
+  transition: background var(--p-t), transform var(--p-t), color var(--p-t);
+}
+.footer-scheme-pill:hover {
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.footer-emergency-box {
+  border-radius: 14px;
+  background: rgba(185,28,28,.18);
+  border: 1px solid rgba(185,28,28,.32);
+  box-shadow: 0 2px 12px rgba(185,28,28,.12);
+}
+.footer-bottom {
+  border-top-color: rgba(255,255,255,.05);
+}
+.footer-bottom p { font-size: .76rem; }
+
+
+/* ───────────────────────────────────────────────────────────
+   23. FLOATING BUTTONS — back-to-top & WhatsApp
+─────────────────────────────────────────────────────────── */
+.back-to-top {
+  width: 50px; height: 50px;
+  box-shadow: 0 4px 20px rgba(26,108,168,.38),
+              0 1px 4px rgba(0,0,0,.15),
+              inset 0 1px 0 rgba(255,255,255,.2);
+  background: linear-gradient(145deg, var(--blue), var(--blue-dark));
+  background-size: 200% 200%;
+}
+.back-to-top:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 12px 36px rgba(26,108,168,.48);
+}
+.whatsapp-float {
+  width: 56px; height: 56px;
+  box-shadow: 0 4px 24px rgba(37,211,102,.42),
+              0 2px 8px rgba(0,0,0,.15),
+              inset 0 1px 0 rgba(255,255,255,.18);
+  transition: transform var(--p-ts), box-shadow var(--p-t);
+}
+.whatsapp-float:hover {
+  transform: scale(1.15) !important;
+  box-shadow: 0 10px 36px rgba(37,211,102,.55);
+}
+.whatsapp-float svg { width: 30px; height: 30px; }
+
+
+/* ───────────────────────────────────────────────────────────
+   24. MOBILE DRAWER — premium
+─────────────────────────────────────────────────────────── */
+.nav-drawer {
+  box-shadow: -8px 0 48px rgba(0,0,0,.18),
+              -1px 0 0 rgba(0,0,0,.05);
+}
+.nav-drawer nav a {
+  font-size: 1rem;
+  border-radius: 10px;
+  padding: .9rem 1.1rem;
+}
+.nav-drawer nav a:hover,
+.nav-drawer nav a.active {
+  border-left-color: var(--blue);
+  background: linear-gradient(90deg, var(--blue-xlight), transparent);
+}
+.nav-drawer-close {
+  background: var(--bg);
+}
+.nav-drawer-close:hover {
+  background: #e0e7ef;
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   25. RESPONSIVE PREMIUM OVERRIDES
+─────────────────────────────────────────────────────────── */
+@media (max-width: 639px) {
+  .section { padding: 3.5rem 0; }
+  .hero-slide-content h1 { letter-spacing: -.02em; }
+  .section-title { font-size: clamp(1.65rem, 5.5vw, 2.2rem); }
+  .appointment-form-wrap { padding: 1.5rem 1.25rem; }
+  .doctor-photo { height: 180px; }
+  .scheme-card { padding: 1.5rem; }
+}
+
+@media (min-width: 640px) {
+  .testimonial-card { padding: 2.5rem; }
+  .scheme-card { padding: 2.25rem; }
+}
+
+@media (min-width: 1024px) {
+  .header { height: 76px; }
+  .specialty-card { padding: 2rem; }
+  .doctor-photo { height: 210px; }
+  .why-card { padding: 1.8rem; }
+}
+
+@media (min-width: 1280px) {
+  .section { padding: 9rem 0; }
+  .stats-section { padding: 5.5rem 0; }
+  .ecg-divider { height: 80px; }
+}
+
+
+/* ───────────────────────────────────────────────────────────
+   26. REDUCED MOTION — override spring easings
+─────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --p-ease-spring: linear;
+    --p-ease-out:    linear;
+    --p-t:   .01ms;
+    --p-ts:  .01ms;
+  }
+}
